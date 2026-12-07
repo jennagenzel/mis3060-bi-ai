@@ -1,6 +1,6 @@
 # Wildcat Capital — Streamlit app (Assignment 8)
 
-**App URL:** _add the Streamlit Community Cloud link here after deployment_
+**App URL:** https://mis3060-bi-ai-mqd9xibtehbzv5ucvdd58j.streamlit.app/
 
 > *"Give us one app where we can see how the firm, each advisor and each client is doing — and trust the numbers."* — Wildcat Capital managing director
 
