@@ -291,12 +291,14 @@ def client_summary(df, year):
         return pd.DataFrame()
 
     def balances_at_last_month(rows):
+        """Each client's AUM in the selection's last month with AUM (a balance); clients who left earlier are absent."""
         rows = rows[rows["aum"] > 0]
         if rows.empty:
             return pd.Series(dtype=float)
         return rows[rows["month"] == rows["month"].max()].groupby("client_id")["aum"].sum()
 
     def at_own_last_snapshot(rows):
+        """Each client's row at their own last snapshot with AUM (for YTD return, benchmark and alpha)."""
         rows = rows[rows["aum"] > 0]
         return rows.loc[rows.groupby("client_id")["month"].idxmax()].set_index("client_id")
 

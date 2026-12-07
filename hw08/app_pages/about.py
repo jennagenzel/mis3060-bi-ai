@@ -87,5 +87,5 @@ if "<!-- app:start -->" not in summary or "<!-- app:end -->" not in summary:
 summary = summary.split("<!-- app:start -->")[1].split("<!-- app:end -->")[0].strip()
 st.info("**AI-assisted and audited.** Drafted by Claude from my verified 2024 numbers, then edited by me. "
         "Every number below is traced in the audit table to a `metrics.py` function and to a test or a "
-        "reconciliation row. The prompt, Claude's draft and my edits are in `claude/audited_summary.md`.")
+        "reconciliation row. The prompt and the final summary are in `claude/audited_summary.md`.")
 st.markdown(summary.replace("$", "\\$"))

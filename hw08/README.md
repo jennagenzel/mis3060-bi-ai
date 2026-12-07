@@ -82,7 +82,7 @@ Deployed on Streamlit Community Cloud from this repository, with main file `hw08
 
 ### Tests (`tests/test_metrics.py`)
 
-**56 `pytest` tests** (18 test functions, one of them parametrized over all 38 reconciliation rows) call `wildcat/metrics.py` directly (not the app) and assert values verified in Assignments 6 and 7:
+**56 `pytest` tests** (19 test functions, one of them parametrized over all 38 reconciliation rows) call `wildcat/metrics.py` directly (not the app) and assert values verified in Assignments 6 and 7:
 
 | Test | What it checks | Source of the expected value |
 |---|---|---|
