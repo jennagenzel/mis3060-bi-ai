@@ -1,0 +1,15 @@
+# Wildcat Capital theme. Power BI blue is the one accent color; everything else is neutral.
+[theme]
+base = "light"
+primaryColor = "#118DFF"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+font = "sans serif"
+baseRadius = "0.6rem"
+borderColor = "#E3E6EB"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
